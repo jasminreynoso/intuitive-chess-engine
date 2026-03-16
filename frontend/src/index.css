@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui;
+  background: #0b0f14;
+}
+
+.app-shell {
+  background: radial-gradient(circle at top left, rgba(59, 185, 207, 0.18), transparent 45%),
+    radial-gradient(circle at 30% 10%, rgba(43, 76, 126, 0.2), transparent 50%),
+    #0b0f14;
+}
+
+.glass-card {
+  background: rgba(16, 22, 29, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 30px rgba(8, 12, 18, 0.2);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
